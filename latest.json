@@ -1,24 +1,18 @@
 {
-  "version": "1.8.0-beta.28",
-  "publishedAt": "2026-11-24",
+  "version": "1.8.0-beta.29",
+  "publishedAt": "2026-11-29",
   "downloadUrl": "https://drive.google.com/drive/folders/1KuWXC_k4gn9SL1BW4_2LViCrNIJ_-PMq?usp=sharing",
-  "notes": [
-    "Fixed license access refresh after manual verification of an active license.",
-    "Preserved secure Windows updates and legacy manual download compatibility."
-  ],
+  "notes": ["Added optional Auto Finish Battle to Valhalla and Las Noches."],
   "sections": [
     {
       "title": "Fixes and Improvements",
-      "items": [
-        "Fixed license access refresh after manual verification of an active license.",
-        "Preserved secure Windows updates and legacy manual download compatibility."
-      ]
+      "items": ["Added optional Auto Finish Battle to Valhalla and Las Noches."]
     }
   ],
   "platform": "win32",
   "arch": "x64",
-  "size": 112823754,
-  "sha512": "122c41d40cae81b61011be6158b47f230552fa9dbe95212e6efafc63db9788eadee6135fc074e8448c7f1c98382dd3a94f9cf1cdd3ab920db9a94e99e2779844",
-  "payload": "eyJ2ZXJzaW9uIjoiMS44LjAtYmV0YS4yOCIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMS0yNCIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2FscXVpemFuYXRoL3BvY2tpZS1uaW5qYS11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjguMC1iZXRhLjI4L1BvY2tpZS1OaW5qYS0xLjguMC1iZXRhLjI4LXdpbi14NjQuZXhlIiwibm90ZXMiOlsiRml4ZWQgbGljZW5zZSBhY2Nlc3MgcmVmcmVzaCBhZnRlciBtYW51YWwgdmVyaWZpY2F0aW9uIG9mIGFuIGFjdGl2ZSBsaWNlbnNlLiIsIlByZXNlcnZlZCBzZWN1cmUgV2luZG93cyB1cGRhdGVzIGFuZCBsZWdhY3kgbWFudWFsIGRvd25sb2FkIGNvbXBhdGliaWxpdHkuIl0sInNlY3Rpb25zIjpbeyJ0aXRsZSI6IkZpeGVzIGFuZCBJbXByb3ZlbWVudHMiLCJpdGVtcyI6WyJGaXhlZCBsaWNlbnNlIGFjY2VzcyByZWZyZXNoIGFmdGVyIG1hbnVhbCB2ZXJpZmljYXRpb24gb2YgYW4gYWN0aXZlIGxpY2Vuc2UuIiwiUHJlc2VydmVkIHNlY3VyZSBXaW5kb3dzIHVwZGF0ZXMgYW5kIGxlZ2FjeSBtYW51YWwgZG93bmxvYWQgY29tcGF0aWJpbGl0eS4iXX1dLCJwbGF0Zm9ybSI6IndpbjMyIiwiYXJjaCI6Ing2NCIsInNpemUiOjExMjgyMzc1NCwic2hhNTEyIjoiMTIyYzQxZDQwY2FlODFiNjEwMTFiZTYxNThiNDdmMjMwNTUyZmE5ZGJlOTUyMTJlNmVmYWZjNjNkYjk3ODhlYWRlZTYxMzVmYzA3NGU4NDQ4YzdmMWM5ODM4MmRkM2E5NGY5Y2YxY2RkM2FiOTIwZGI5YTk0ZTk5ZTI3Nzk4NDQifQ==",
-  "signature": "DCV8hzA8nJ2+rZbJHJaZ4ckpfxvmmT49Avr/3OGNYOHDg/rEShNfhdRO+4ceq6sOXerhyUrU3y2VoMxWYhXJBA=="
+  "size": 112824063,
+  "sha512": "8bd0a92832734cb7904c9650f983571e70c3485ca893eccc8aa55ddfa756e0cc2870d257056c4a58a9be15340726d1fd20d1e7808b770850e18390ca39fd9e2b",
+  "payload": "eyJ2ZXJzaW9uIjoiMS44LjAtYmV0YS4yOSIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMS0yNiIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2FscXVpemFuYXRoL3BvY2tpZS1uaW5qYS11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjguMC1iZXRhLjI5L1BvY2tpZS1OaW5qYS0xLjguMC1iZXRhLjI5LXdpbi14NjQuZXhlIiwibm90ZXMiOlsiQWRkZWQgb3B0aW9uYWwgQXV0byBGaW5pc2ggQmF0dGxlIHRvIFZhbGhhbGxhIGFuZCBMYXMgTm9jaGVzLiIsIkltcHJvdmVkIEJsb29kYm9pbCBEZW1vbiBjYW52YXMgdGFyZ2V0aW5nIChyZXF1aXJlcyBsaXZlIHZlcmlmaWNhdGlvbikuIl0sInNlY3Rpb25zIjpbeyJ0aXRsZSI6IkZpeGVzIGFuZCBJbXByb3ZlbWVudHMiLCJpdGVtcyI6WyJBZGRlZCBvcHRpb25hbCBBdXRvIEZpbmlzaCBCYXR0bGUgdG8gVmFsaGFsbGEgYW5kIExhcyBOb2NoZXMuIiwiSW1wcm92ZWQgQmxvb2Rib2lsIERlbW9uIGNhbnZhcyB0YXJnZXRpbmcgKHJlcXVpcmVzIGxpdmUgdmVyaWZpY2F0aW9uKS4iXX1dLCJwbGF0Zm9ybSI6IndpbjMyIiwiYXJjaCI6Ing2NCIsInNpemUiOjExMjgyNDA2Mywic2hhNTEyIjoiOGJkMGE5MjgzMjczNGNiNzkwNGM5NjUwZjk4MzU3MWU3MGMzNDg1Y2E4OTNlY2NjOGFhNTVkZGZhNzU2ZTBjYzI4NzBkMjU3MDU2YzRhNThhOWJlMTUzNDA3MjZkMWZkMjBkMWU3ODA4Yjc3MDg1MGUxODM5MGNhMzlmZDllMmIifQ==",
+  "signature": "PzNbn9ccikK7zQWbcl6lhr1hjlwEIctmwVcIKbKxiv9YwcMY6t6vqXBUVQIctBjkK8KL4LY+zSxBKNfqxJbuDA=="
 }
