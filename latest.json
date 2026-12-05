@@ -1,1 +1,34 @@
-
+{
+  "version": "1.8.0-beta.30",
+  "publishedAt": "2026-12-05",
+  "downloadUrl": "https://github.com/alquizanath/pockie-ninja-updates/releases/download/v1.8.0-beta.30/Pockie-Ninja-1.8.0-beta.30-win-x64.exe",
+  "notes": [
+    "Improved compatibility with the updated in-game dropdown interface.",
+    "Improved Multi-Sell filter selection in Slot Machine and Tailed Beast.",
+    "Updated dropdown handling in Outfit Collection.",
+    "Added shared dropdown utilities and compatibility tests."
+  ],
+  "sections": [
+    {
+      "title": "Fixes and Improvements",
+      "items": [
+        "Improved compatibility with the updated in-game dropdown interface.",
+        "Improved Multi-Sell filter selection in Slot Machine and Tailed Beast.",
+        "Updated dropdown handling in Outfit Collection."
+      ]
+    },
+    {
+      "title": "Technical Improvements",
+      "items": [
+        "Added shared dropdown selection utilities.",
+        "Added dropdown compatibility tests."
+      ]
+    }
+  ],
+  "platform": "win32",
+  "arch": "x64",
+  "size": 112825606,
+  "sha512": "d7afcf4e3b2ddfde5e364d67cf8bd11d8b6b98de17db45eac8e0c059fdabbb05f78ff924befeac786045a322bea8cbc44e7669b72ca0496d08e85d546b69f2c3",
+  "payload": "eyJ2ZXJzaW9uIjoiMS44LjAtYmV0YS4zMCIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0wNSIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2FscXVpemFuYXRoL3BvY2tpZS1uaW5qYS11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjguMC1iZXRhLjMwL1BvY2tpZS1OaW5qYS0xLjguMC1iZXRhLjMwLXdpbi14NjQuZXhlIiwibm90ZXMiOlsiSW1wcm92ZWQgY29tcGF0aWJpbGl0eSB3aXRoIHRoZSB1cGRhdGVkIGluLWdhbWUgZHJvcGRvd24gaW50ZXJmYWNlLiIsIkltcHJvdmVkIE11bHRpLVNlbGwgZmlsdGVyIHNlbGVjdGlvbiBpbiBTbG90IE1hY2hpbmUgYW5kIFRhaWxlZCBCZWFzdC4iLCJVcGRhdGVkIGRyb3Bkb3duIGhhbmRsaW5nIGluIE91dGZpdCBDb2xsZWN0aW9uLiIsIkFkZGVkIHNoYXJlZCBkcm9wZG93biB1dGlsaXRpZXMgYW5kIGNvbXBhdGliaWxpdHkgdGVzdHMuIl0sInNlY3Rpb25zIjpbeyJ0aXRsZSI6IkZpeGVzIGFuZCBJbXByb3ZlbWVudHMiLCJpdGVtcyI6WyJJbXByb3ZlZCBjb21wYXRpYmlsaXR5IHdpdGggdGhlIHVwZGF0ZWQgaW4tZ2FtZSBkcm9wZG93biBpbnRlcmZhY2UuIiwiSW1wcm92ZWQgTXVsdGktU2VsbCBmaWx0ZXIgc2VsZWN0aW9uIGluIFNsb3QgTWFjaGluZSBhbmQgVGFpbGVkIEJlYXN0LiIsIlVwZGF0ZWQgZHJvcGRvd24gaGFuZGxpbmcgaW4gT3V0Zml0IENvbGxlY3Rpb24uIl19LHsidGl0bGUiOiJUZWNobmljYWwgSW1wcm92ZW1lbnRzIiwiaXRlbXMiOlsiQWRkZWQgc2hhcmVkIGRyb3Bkb3duIHNlbGVjdGlvbiB1dGlsaXRpZXMuIiwiQWRkZWQgZHJvcGRvd24gY29tcGF0aWJpbGl0eSB0ZXN0cy4iXX1dLCJwbGF0Zm9ybSI6IndpbjMyIiwiYXJjaCI6Ing2NCIsInNpemUiOjExMjgyNTYwNiwic2hhNTEyIjoiZDdhZmNmNGUzYjJkZGZkZTVlMzY0ZDY3Y2Y4YmQxMWQ4YjZiOThkZTE3ZGI0NWVhYzhlMGMwNTlmZGFiYmIwNWY3OGZmOTI0YmVmZWFjNzg2MDQ1YTMyMmJlYThjYmM0NGU3NjY5YjcyY2EwNDk2ZDA4ZTg1ZDU0NmI2OWYyYzMifQ==",
+  "signature": "vkpi3MNC84n3aRDr1AxvSDa/ku/Y9Hu+9LjGj32KjrVSMgD+f/QbgTIxAUAw6pDGWES1XLiPZkPOWchMPGFxAA=="
+}
