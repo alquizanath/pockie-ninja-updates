@@ -1,34 +1,31 @@
 {
-  "version": "1.8.0-beta.30",
-  "publishedAt": "2026-12-05",
-  "downloadUrl": "https://github.com/alquizanath/pockie-ninja-updates/releases/download/v1.8.0-beta.30/Pockie-Ninja-1.8.0-beta.30-win-x64.exe",
+  "version": "1.8.0-beta.31",
+  "publishedAt": "2026-12-07",
+  "downloadUrl": "https://github.com/alquizanath/pockie-ninja-updates/releases/download/v1.8.0-beta.31/Pockie-Ninja-1.8.0-beta.31-win-x64.exe",
   "notes": [
-    "Improved compatibility with the updated in-game dropdown interface.",
-    "Improved Multi-Sell filter selection in Slot Machine and Tailed Beast.",
-    "Updated dropdown handling in Outfit Collection.",
-    "Added shared dropdown utilities and compatibility tests."
+    "Added Christmas Event automation.",
+    "Added a dedicated Seasonal Events section.",
+    "Introduced a redesigned Christmas Event dashboard with objective tracking.",
+    "Improved Outdoor Exploration Stop responsiveness.",
+    "Improved browser connection and resource cleanup."
   ],
   "sections": [
     {
-      "title": "Fixes and Improvements",
+      "title": "New Features",
       "items": [
-        "Improved compatibility with the updated in-game dropdown interface.",
-        "Improved Multi-Sell filter selection in Slot Machine and Tailed Beast.",
-        "Updated dropdown handling in Outfit Collection."
-      ]
-    },
-    {
-      "title": "Technical Improvements",
-      "items": [
-        "Added shared dropdown selection utilities.",
-        "Added dropdown compatibility tests."
+        "Added Christmas Event automation under Seasonal Events.",
+        "Automated Little Snowman, Big Snowman, and Evil Santa battles.",
+        "Automated Christmas Arena objectives and reward claiming.",
+        "Added automatic material farming for Evil Santa battles.",
+        "Added mission progress tracking and automatic skipping of completed objectives.",
+        "Added automatic scene panel clearance for unobstructed event navigation."
       ]
     }
   ],
   "platform": "win32",
   "arch": "x64",
-  "size": 112825606,
-  "sha512": "d7afcf4e3b2ddfde5e364d67cf8bd11d8b6b98de17db45eac8e0c059fdabbb05f78ff924befeac786045a322bea8cbc44e7669b72ca0496d08e85d546b69f2c3",
-  "payload": "eyJ2ZXJzaW9uIjoiMS44LjAtYmV0YS4zMCIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0wNSIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2FscXVpemFuYXRoL3BvY2tpZS1uaW5qYS11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjguMC1iZXRhLjMwL1BvY2tpZS1OaW5qYS0xLjguMC1iZXRhLjMwLXdpbi14NjQuZXhlIiwibm90ZXMiOlsiSW1wcm92ZWQgY29tcGF0aWJpbGl0eSB3aXRoIHRoZSB1cGRhdGVkIGluLWdhbWUgZHJvcGRvd24gaW50ZXJmYWNlLiIsIkltcHJvdmVkIE11bHRpLVNlbGwgZmlsdGVyIHNlbGVjdGlvbiBpbiBTbG90IE1hY2hpbmUgYW5kIFRhaWxlZCBCZWFzdC4iLCJVcGRhdGVkIGRyb3Bkb3duIGhhbmRsaW5nIGluIE91dGZpdCBDb2xsZWN0aW9uLiIsIkFkZGVkIHNoYXJlZCBkcm9wZG93biB1dGlsaXRpZXMgYW5kIGNvbXBhdGliaWxpdHkgdGVzdHMuIl0sInNlY3Rpb25zIjpbeyJ0aXRsZSI6IkZpeGVzIGFuZCBJbXByb3ZlbWVudHMiLCJpdGVtcyI6WyJJbXByb3ZlZCBjb21wYXRpYmlsaXR5IHdpdGggdGhlIHVwZGF0ZWQgaW4tZ2FtZSBkcm9wZG93biBpbnRlcmZhY2UuIiwiSW1wcm92ZWQgTXVsdGktU2VsbCBmaWx0ZXIgc2VsZWN0aW9uIGluIFNsb3QgTWFjaGluZSBhbmQgVGFpbGVkIEJlYXN0LiIsIlVwZGF0ZWQgZHJvcGRvd24gaGFuZGxpbmcgaW4gT3V0Zml0IENvbGxlY3Rpb24uIl19LHsidGl0bGUiOiJUZWNobmljYWwgSW1wcm92ZW1lbnRzIiwiaXRlbXMiOlsiQWRkZWQgc2hhcmVkIGRyb3Bkb3duIHNlbGVjdGlvbiB1dGlsaXRpZXMuIiwiQWRkZWQgZHJvcGRvd24gY29tcGF0aWJpbGl0eSB0ZXN0cy4iXX1dLCJwbGF0Zm9ybSI6IndpbjMyIiwiYXJjaCI6Ing2NCIsInNpemUiOjExMjgyNTYwNiwic2hhNTEyIjoiZDdhZmNmNGUzYjJkZGZkZTVlMzY0ZDY3Y2Y4YmQxMWQ4YjZiOThkZTE3ZGI0NWVhYzhlMGMwNTlmZGFiYmIwNWY3OGZmOTI0YmVmZWFjNzg2MDQ1YTMyMmJlYThjYmM0NGU3NjY5YjcyY2EwNDk2ZDA4ZTg1ZDU0NmI2OWYyYzMifQ==",
-  "signature": "vkpi3MNC84n3aRDr1AxvSDa/ku/Y9Hu+9LjGj32KjrVSMgD+f/QbgTIxAUAw6pDGWES1XLiPZkPOWchMPGFxAA=="
+  "size": 112834875,
+  "sha512": "b35ee6a45e562bd377eea59c1f511c56a823ecc7d5a3931b7713ff6581709a6c4b1673355a29dcf8681975e73d0ffc814a828e8f80432baf82e71e992a028a09",
+  "payload": "eyJ2ZXJzaW9uIjoiMS44LjAtYmV0YS4zMSIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0wNyIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2FscXVpemFuYXRoL3BvY2tpZS1uaW5qYS11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjguMC1iZXRhLjMxL1BvY2tpZS1OaW5qYS0xLjguMC1iZXRhLjMxLXdpbi14NjQuZXhlIiwibm90ZXMiOlsiQWRkZWQgQ2hyaXN0bWFzIEV2ZW50IGF1dG9tYXRpb24uIiwiQWRkZWQgYSBkZWRpY2F0ZWQgU2Vhc29uYWwgRXZlbnRzIHNlY3Rpb24uIiwiSW50cm9kdWNlZCBhIHJlZGVzaWduZWQgQ2hyaXN0bWFzIEV2ZW50IGRhc2hib2FyZCB3aXRoIG9iamVjdGl2ZSB0cmFja2luZy4iLCJJbXByb3ZlZCBPdXRkb29yIEV4cGxvcmF0aW9uIFN0b3AgcmVzcG9uc2l2ZW5lc3MuIiwiSW1wcm92ZWQgYnJvd3NlciBjb25uZWN0aW9uIGFuZCByZXNvdXJjZSBjbGVhbnVwLiJdLCJzZWN0aW9ucyI6W3sidGl0bGUiOiJOZXcgRmVhdHVyZXMiLCJpdGVtcyI6WyJBZGRlZCBDaHJpc3RtYXMgRXZlbnQgYXV0b21hdGlvbiB1bmRlciBTZWFzb25hbCBFdmVudHMuIiwiQXV0b21hdGVkIExpdHRsZSBTbm93bWFuLCBCaWcgU25vd21hbiwgYW5kIEV2aWwgU2FudGEgYmF0dGxlcy4iLCJBdXRvbWF0ZWQgQ2hyaXN0bWFzIEFyZW5hIG9iamVjdGl2ZXMgYW5kIHJld2FyZCBjbGFpbWluZy4iLCJBZGRlZCBhdXRvbWF0aWMgbWF0ZXJpYWwgZmFybWluZyBmb3IgRXZpbCBTYW50YSBiYXR0bGVzLiIsIkFkZGVkIG1pc3Npb24gcHJvZ3Jlc3MgdHJhY2tpbmcgYW5kIGF1dG9tYXRpYyBza2lwcGluZyBvZiBjb21wbGV0ZWQgb2JqZWN0aXZlcy4iLCJBZGRlZCBhdXRvbWF0aWMgc2NlbmUgcGFuZWwgY2xlYXJhbmNlIGZvciB1bm9ic3RydWN0ZWQgZXZlbnQgbmF2aWdhdGlvbi4iXX0seyJ0aXRsZSI6IlVzZXIgSW50ZXJmYWNlIEltcHJvdmVtZW50cyIsIml0ZW1zIjpbIkludHJvZHVjZWQgYSBkZWRpY2F0ZWQgQ2hyaXN0bWFzIEV2ZW50IGRhc2hib2FyZC4iLCJBZGRlZCBvYmplY3RpdmUgY29tcGxldGlvbiBpbmRpY2F0b3JzIGFuZCBvdmVyYWxsIHByb2dyZXNzIHRyYWNraW5nLiIsIkFkZGVkIGEgY29sbGFwc2libGUgU2Vhc29uYWwgRXZlbnRzIHNlY3Rpb24gaW4gdGhlIHNpZGViYXIuIl19LHsidGl0bGUiOiJGaXhlcyBhbmQgSW1wcm92ZW1lbnRzIiwiaXRlbXMiOlsiSW1wcm92ZWQgQ2hyaXN0bWFzIE5QQyBtZW51IGRpc21pc3NhbCBhbmQgbWF0ZXJpYWwgZmFybWluZyB0cmFuc2l0aW9ucy4iLCJJbXByb3ZlZCBPdXRkb29yIEV4cGxvcmF0aW9uIFN0b3AgcmVzcG9uc2l2ZW5lc3MuIiwiSW1wcm92ZWQgc2FmZSBjYW5jZWxsYXRpb24gZHVyaW5nIE91dGRvb3IgRXhwbG9yYXRpb24gcHJvZ3Jlc3MgcmVmcmVzaC4iLCJJbXByb3ZlZCBUYWlsZWQgQmVhc3QgYW5kIE91dGRvb3IgRGVtb24gQm9zcyBicm93c2VyIGNvbm5lY3Rpb24gY2xlYW51cC4iXX0seyJ0aXRsZSI6IlRlY2huaWNhbCBJbXByb3ZlbWVudHMiLCJpdGVtcyI6WyJJbXByb3ZlZCBDRFAgY29ubmVjdGlvbiBsaWZlY3ljbGUgbWFuYWdlbWVudC4iLCJJbXByb3ZlZCBNdXRhdGlvbk9ic2VydmVyIGNsZWFudXAgYW5kIHRpbWVvdXQgaGFuZGxpbmcuIiwiVXBkYXRlZCBwcm9kdWN0aW9uIGRlcGVuZGVuY2llcyB0byBhZGRyZXNzIHJlcG9ydGVkIHNlY3VyaXR5IHZ1bG5lcmFiaWxpdGllcy4iXX1dLCJwbGF0Zm9ybSI6IndpbjMyIiwiYXJjaCI6Ing2NCIsInNpemUiOjExMjgzNDg3NSwic2hhNTEyIjoiYjM1ZWU2YTQ1ZTU2MmJkMzc3ZWVhNTljMWY1MTFjNTZhODIzZWNjN2Q1YTM5MzFiNzcxM2ZmNjU4MTcwOWE2YzRiMTY3MzM1NWEyOWRjZjg2ODE5NzVlNzNkMGZmYzgxNGE4MjhlOGY4MDQzMmJhZjgyZTcxZTk5MmEwMjhhMDkifQ==",
+  "signature": "M64UxntbS5pBdGNu2H5Rb3z5x11tFbgcedJLj3FrKi2BWi/d3DqmL90mOdNeJJsnhFeSIhnbvlGVqNSmKO6zBg=="
 }
