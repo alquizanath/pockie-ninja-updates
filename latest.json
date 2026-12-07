@@ -1,31 +1,25 @@
 {
-  "version": "1.8.0-beta.31",
+  "version": "1.8.0-beta.32",
   "publishedAt": "2026-12-07",
-  "downloadUrl": "https://github.com/alquizanath/pockie-ninja-updates/releases/download/v1.8.0-beta.31/Pockie-Ninja-1.8.0-beta.31-win-x64.exe",
+  "downloadUrl": "https://github.com/alquizanath/pockie-ninja-updates/releases/download/v1.8.0-beta.32/Pockie-Ninja-1.8.0-beta.32-win-x64.exe",
   "notes": [
-    "Added Christmas Event automation.",
-    "Added a dedicated Seasonal Events section.",
-    "Introduced a redesigned Christmas Event dashboard with objective tracking.",
-    "Improved Outdoor Exploration Stop responsiveness.",
-    "Improved browser connection and resource cleanup."
+    "Fixed Christmas Event compatibility with the updated Chat UI.",
+    "Improved Gingerbread House material refresh validation."
   ],
   "sections": [
     {
-      "title": "New Features",
+      "title": "Fixes and Improvements",
       "items": [
-        "Added Christmas Event automation under Seasonal Events.",
-        "Automated Little Snowman, Big Snowman, and Evil Santa battles.",
-        "Automated Christmas Arena objectives and reward claiming.",
-        "Added automatic material farming for Evil Santa battles.",
-        "Added mission progress tracking and automatic skipping of completed objectives.",
-        "Added automatic scene panel clearance for unobstructed event navigation."
+        "Fixed automatic Chat minimization for the updated game interface.",
+        "Retained compatibility with the legacy Chat interface.",
+        "Increased Gingerbread House quantity refresh delay to prevent premature material checks."
       ]
     }
   ],
   "platform": "win32",
   "arch": "x64",
-  "size": 112834875,
-  "sha512": "b35ee6a45e562bd377eea59c1f511c56a823ecc7d5a3931b7713ff6581709a6c4b1673355a29dcf8681975e73d0ffc814a828e8f80432baf82e71e992a028a09",
-  "payload": "eyJ2ZXJzaW9uIjoiMS44LjAtYmV0YS4zMSIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0wNyIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2FscXVpemFuYXRoL3BvY2tpZS1uaW5qYS11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjguMC1iZXRhLjMxL1BvY2tpZS1OaW5qYS0xLjguMC1iZXRhLjMxLXdpbi14NjQuZXhlIiwibm90ZXMiOlsiQWRkZWQgQ2hyaXN0bWFzIEV2ZW50IGF1dG9tYXRpb24uIiwiQWRkZWQgYSBkZWRpY2F0ZWQgU2Vhc29uYWwgRXZlbnRzIHNlY3Rpb24uIiwiSW50cm9kdWNlZCBhIHJlZGVzaWduZWQgQ2hyaXN0bWFzIEV2ZW50IGRhc2hib2FyZCB3aXRoIG9iamVjdGl2ZSB0cmFja2luZy4iLCJJbXByb3ZlZCBPdXRkb29yIEV4cGxvcmF0aW9uIFN0b3AgcmVzcG9uc2l2ZW5lc3MuIiwiSW1wcm92ZWQgYnJvd3NlciBjb25uZWN0aW9uIGFuZCByZXNvdXJjZSBjbGVhbnVwLiJdLCJzZWN0aW9ucyI6W3sidGl0bGUiOiJOZXcgRmVhdHVyZXMiLCJpdGVtcyI6WyJBZGRlZCBDaHJpc3RtYXMgRXZlbnQgYXV0b21hdGlvbiB1bmRlciBTZWFzb25hbCBFdmVudHMuIiwiQXV0b21hdGVkIExpdHRsZSBTbm93bWFuLCBCaWcgU25vd21hbiwgYW5kIEV2aWwgU2FudGEgYmF0dGxlcy4iLCJBdXRvbWF0ZWQgQ2hyaXN0bWFzIEFyZW5hIG9iamVjdGl2ZXMgYW5kIHJld2FyZCBjbGFpbWluZy4iLCJBZGRlZCBhdXRvbWF0aWMgbWF0ZXJpYWwgZmFybWluZyBmb3IgRXZpbCBTYW50YSBiYXR0bGVzLiIsIkFkZGVkIG1pc3Npb24gcHJvZ3Jlc3MgdHJhY2tpbmcgYW5kIGF1dG9tYXRpYyBza2lwcGluZyBvZiBjb21wbGV0ZWQgb2JqZWN0aXZlcy4iLCJBZGRlZCBhdXRvbWF0aWMgc2NlbmUgcGFuZWwgY2xlYXJhbmNlIGZvciB1bm9ic3RydWN0ZWQgZXZlbnQgbmF2aWdhdGlvbi4iXX1dLCJwbGF0Zm9ybSI6IndpbjMyIiwiYXJjaCI6Ing2NCIsInNpemUiOjExMjgzNDg3NSwic2hhNTEyIjoiYjM1ZWU2YTQ1ZTU2MmJkMzc3ZWVhNTljMWY1MTFjNTZhODIzZWNjN2Q1YTM5MzFiNzcxM2ZmNjU4MTcwOWE2YzRiMTY3MzM1NWEyOWRjZjg2ODE5NzVlNzNkMGZmYzgxNGE4MjhlOGY4MDQzMmJhZjgyZTcxZTk5MmEwMjhhMDkifQ==",
-  "signature": "gYJvsE+vTkiukTc6qno59NLKQgs2R6GbraYuB0smeEQ/sUb7AO2h6sSY3sA9+1HaXqKFS8CPL8/SUhqfmyuVBQ=="
+  "size": 112835057,
+  "sha512": "28745019610b4e2a05623d304526eeb49fa2dd8622f8bb1bcd393fc6346e7dc7cf5b7ab049a67f85f5187d2aeda7aca7f3dacf091edf1aadcd3ca4ea514c2a9f",
+  "payload": "eyJ2ZXJzaW9uIjoiMS44LjAtYmV0YS4zMiIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0wNyIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2FscXVpemFuYXRoL3BvY2tpZS1uaW5qYS11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjguMC1iZXRhLjMyL1BvY2tpZS1OaW5qYS0xLjguMC1iZXRhLjMyLXdpbi14NjQuZXhlIiwibm90ZXMiOlsiRml4ZWQgQ2hyaXN0bWFzIEV2ZW50IGNvbXBhdGliaWxpdHkgd2l0aCB0aGUgdXBkYXRlZCBDaGF0IFVJLiIsIkltcHJvdmVkIEdpbmdlcmJyZWFkIEhvdXNlIG1hdGVyaWFsIHJlZnJlc2ggdmFsaWRhdGlvbi4iXSwic2VjdGlvbnMiOlt7InRpdGxlIjoiRml4ZXMgYW5kIEltcHJvdmVtZW50cyIsIml0ZW1zIjpbIkZpeGVkIGF1dG9tYXRpYyBDaGF0IG1pbmltaXphdGlvbiBmb3IgdGhlIHVwZGF0ZWQgZ2FtZSBpbnRlcmZhY2UuIiwiUmV0YWluZWQgY29tcGF0aWJpbGl0eSB3aXRoIHRoZSBsZWdhY3kgQ2hhdCBpbnRlcmZhY2UuIiwiSW5jcmVhc2VkIEdpbmdlcmJyZWFkIEhvdXNlIHF1YW50aXR5IHJlZnJlc2ggZGVsYXkgdG8gcHJldmVudCBwcmVtYXR1cmUgbWF0ZXJpYWwgY2hlY2tzLiJdfV0sInBsYXRmb3JtIjoid2luMzIiLCJhcmNoIjoieDY0Iiwic2l6ZSI6MTEyODM1MDU3LCJzaGE1MTIiOiIyODc0NTAxOTYxMGI0ZTJhMDU2MjNkMzA0NTI2ZWViNDlmYTJkZDg2MjJmOGJiMWJjZDM5M2ZjNjM0NmU3ZGM3Y2Y1YjdhYjA0OWE2N2Y4NWY1MTg3ZDJhZWRhN2FjYTdmM2RhY2YwOTFlZGYxYWFkY2QzY2E0ZWE1MTRjMmE5ZiJ9",
+  "signature": "hKeappVWbdJS1dke32Ee3EuhF57OMjDhECSV/RonKI9q17M5t1eE0q/5afh4KzvQykX6rMXlwYnUu+Q4dJRoDQ=="
 }
