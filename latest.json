@@ -1,25 +1,27 @@
 {
-  "version": "1.8.0-beta.32",
-  "publishedAt": "2026-12-07",
-  "downloadUrl": "https://github.com/alquizanath/pockie-ninja-updates/releases/download/v1.8.0-beta.32/Pockie-Ninja-1.8.0-beta.32-win-x64.exe",
+  "version": "1.8.0-beta.33",
+  "publishedAt": "2026-12-12",
+  "downloadUrl": "https://github.com/alquizanath/pockie-ninja-updates/releases/download/v1.8.0-beta.33/Pockie-Ninja-1.8.0-beta.33-win-x64.exe",
   "notes": [
-    "Fixed Christmas Event compatibility with the updated Chat UI.",
-    "Improved Gingerbread House material refresh validation."
+    "Improved Christmas Event Arena navigation.",
+    "Improved Combat Results closing reliability.",
+    "Added automatic level-up popup dismissal and automation continuation."
   ],
   "sections": [
     {
       "title": "Fixes and Improvements",
       "items": [
-        "Fixed automatic Chat minimization for the updated game interface.",
-        "Retained compatibility with the legacy Chat interface.",
-        "Increased Gingerbread House quantity refresh delay to prevent premature material checks."
+        "Improved Arena building detection and navigation across villages.",
+        "Added recovery handling for temporarily obstructed Combat Results controls.",
+        "Automatically closes level-up and skill discovery popups.",
+        "Continues Christmas Event automation after successful popup dismissal."
       ]
     }
   ],
   "platform": "win32",
   "arch": "x64",
-  "size": 112835057,
-  "sha512": "28745019610b4e2a05623d304526eeb49fa2dd8622f8bb1bcd393fc6346e7dc7cf5b7ab049a67f85f5187d2aeda7aca7f3dacf091edf1aadcd3ca4ea514c2a9f",
-  "payload": "eyJ2ZXJzaW9uIjoiMS44LjAtYmV0YS4zMiIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0wNyIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2FscXVpemFuYXRoL3BvY2tpZS1uaW5qYS11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjguMC1iZXRhLjMyL1BvY2tpZS1OaW5qYS0xLjguMC1iZXRhLjMyLXdpbi14NjQuZXhlIiwibm90ZXMiOlsiRml4ZWQgQ2hyaXN0bWFzIEV2ZW50IGNvbXBhdGliaWxpdHkgd2l0aCB0aGUgdXBkYXRlZCBDaGF0IFVJLiIsIkltcHJvdmVkIEdpbmdlcmJyZWFkIEhvdXNlIG1hdGVyaWFsIHJlZnJlc2ggdmFsaWRhdGlvbi4iXSwic2VjdGlvbnMiOlt7InRpdGxlIjoiRml4ZXMgYW5kIEltcHJvdmVtZW50cyIsIml0ZW1zIjpbIkZpeGVkIGF1dG9tYXRpYyBDaGF0IG1pbmltaXphdGlvbiBmb3IgdGhlIHVwZGF0ZWQgZ2FtZSBpbnRlcmZhY2UuIiwiUmV0YWluZWQgY29tcGF0aWJpbGl0eSB3aXRoIHRoZSBsZWdhY3kgQ2hhdCBpbnRlcmZhY2UuIiwiSW5jcmVhc2VkIEdpbmdlcmJyZWFkIEhvdXNlIHF1YW50aXR5IHJlZnJlc2ggZGVsYXkgdG8gcHJldmVudCBwcmVtYXR1cmUgbWF0ZXJpYWwgY2hlY2tzLiJdfV0sInBsYXRmb3JtIjoid2luMzIiLCJhcmNoIjoieDY0Iiwic2l6ZSI6MTEyODM1MDU3LCJzaGE1MTIiOiIyODc0NTAxOTYxMGI0ZTJhMDU2MjNkMzA0NTI2ZWViNDlmYTJkZDg2MjJmOGJiMWJjZDM5M2ZjNjM0NmU3ZGM3Y2Y1YjdhYjA0OWE2N2Y4NWY1MTg3ZDJhZWRhN2FjYTdmM2RhY2YwOTFlZGYxYWFkY2QzY2E0ZWE1MTRjMmE5ZiJ9",
-  "signature": "hKeappVWbdJS1dke32Ee3EuhF57OMjDhECSV/RonKI9q17M5t1eE0q/5afh4KzvQykX6rMXlwYnUu+Q4dJRoDQ=="
+  "size": 112836457,
+  "sha512": "236eca53e5d6f858d72bd5a75a4899b16988ce36d854370224beab1401369341c012ef303b66d2960552ee873524c4f7344503f9dec26da2d4824e5f9c6a1fff",
+  "payload": "eyJ2ZXJzaW9uIjoiMS44LjAtYmV0YS4zMyIsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0xMiIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2FscXVpemFuYXRoL3BvY2tpZS1uaW5qYS11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjguMC1iZXRhLjMzL1BvY2tpZS1OaW5qYS0xLjguMC1iZXRhLjMzLXdpbi14NjQuZXhlIiwibm90ZXMiOlsiSW1wcm92ZWQgQ2hyaXN0bWFzIEV2ZW50IEFyZW5hIG5hdmlnYXRpb24uIiwiSW1wcm92ZWQgQ29tYmF0IFJlc3VsdHMgY2xvc2luZyByZWxpYWJpbGl0eS4iLCJBZGRlZCBhdXRvbWF0aWMgbGV2ZWwtdXAgcG9wdXAgZGlzbWlzc2FsIGFuZCBhdXRvbWF0aW9uIGNvbnRpbnVhdGlvbi4iXSwic2VjdGlvbnMiOlt7InRpdGxlIjoiRml4ZXMgYW5kIEltcHJvdmVtZW50cyIsIml0ZW1zIjpbIkltcHJvdmVkIEFyZW5hIGJ1aWxkaW5nIGRldGVjdGlvbiBhbmQgbmF2aWdhdGlvbiBhY3Jvc3MgdmlsbGFnZXMuIiwiQWRkZWQgcmVjb3ZlcnkgaGFuZGxpbmcgZm9yIHRlbXBvcmFyaWx5IG9ic3RydWN0ZWQgQ29tYmF0IFJlc3VsdHMgY29udHJvbHMuIiwiQXV0b21hdGljYWxseSBjbG9zZXMgbGV2ZWwtdXAgYW5kIHNraWxsIGRpc2NvdmVyeSBwb3B1cHMuIiwiQ29udGludWVzIENocmlzdG1hcyBFdmVudCBhdXRvbWF0aW9uIGFmdGVyIHN1Y2Nlc3NmdWwgcG9wdXAgZGlzbWlzc2FsLiJdfV0sInBsYXRmb3JtIjoid2luMzIiLCJhcmNoIjoieDY0Iiwic2l6ZSI6MTEyODM2NDU3LCJzaGE1MTIiOiIyMzZlY2E1M2U1ZDZmODU4ZDcyYmQ1YTc1YTQ4OTliMTY5ODhjZTM2ZDg1NDM3MDIyNGJlYWIxNDAxMzY5MzQxYzAxMmVmMzAzYjY2ZDI5NjA1NTJlZTg3MzUyNGM0ZjczNDQ1MDNmOWRlYzI2ZGEyZDQ4MjRlNWY5YzZhMWZmZiJ9",
+  "signature": "+tZK/I72AZ79LRq9rtHBcaZipS4xzRQql7kd5Xo62eMuxTdhiqM6bH/ZP+E2D5ppz7rqNscDDVel8DHTuSzCCw=="
 }
